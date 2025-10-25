@@ -74,6 +74,27 @@ my-better-t-app/
 - `bun db:push`: Push schema changes to database
 - `bun db:studio`: Open database studio UI
 
+From the `ai-assisted-workflows` repo run to put these in your global claude config
 ```sh
-/plan-linear-new-format ./docs/prd.md --linear-project-id test-todo-app-project-590e62ba2ec8 --estimate-style tshirt
+./systems/claude-code/install.sh ~
 ```
+
+and to put it in the root of this repo
+```sh
+./systems/claude-code/install.sh /path/to/this/repo
+```
+
+I scaffolded out this project with the /create-project command
+
+then I ran this command
+```sh
+/linear-workflow:in-progress-items:plan-linear-new-format ./docs/prd.md --linear-project-id test-todo-app-project-590e62ba2ec8 --estimate-style tshirt
+```
+and that will create this "cycle" in the `.workspace` directory and it will run all the way through to creating tickets
+
+to get a sense of what all happens in this flow you can read the `.claude/commands/linear-workflow/docs/workflow.md` that explains it.
+
+you can also follow all the `-output.json` within that `.workspace` directory but ultimately it created a bunch of spec'd out tickets within [here](https://linear.app/enzo-health/project/todo-app-mvp-7ae04e5cc735/issues).
+
+## Improvements needed
+I need to pass context of the app and technologies used so it can actually come up with the right work to be done.
