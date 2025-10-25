@@ -1,0 +1,19 @@
+{
+    "id": "19c21ab5-a6f2-4f34-b5ca-440e252f2408",
+    "identifier": "TES-20",
+    "title": "End-to-end onboarding flow validation",
+    "description": "## Task Objective\n\nTest complete onboarding flow to validate 80% of users complete first task within 2 minutes\n\n## Requirements\n\n* 80% of users complete first task within 2 minutes of sign-up\n* Launch a clean MVP with zero learning curve\n\n## Acceptance Criteria\n\n* Given new user, when completing full onboarding, then first task created within 2 minutes\n* Given onboarding flow, when tested with 10 users, then ≥8 users (80%) complete first task in <2min\n* Given registration to first task, when measured, then zero help documentation is required\n* Given onboarding test, when complete, then all critical paths (signup, login, create task) validated\n* Given user feedback, when collected, then zero learning curve requirement is validated\n\n---\n\n<!-- plan-hash:226b0114e8c5f4bafd2dd9c2ed747554638cb2dfb2f875ef5f2c4cdf88ce0b4a -->\n<!-- plan-version:3 -->\n<!-- project-id:2a4f5a76-0937-4c2b-8e84-8f38150193cc -->",
+    "url": "https://linear.app/enzo-health/issue/TES-20/end-to-end-onboarding-flow-validation",
+    "gitBranchName": "dan/tes-20-end-to-end-onboarding-flow-validation",
+    "createdAt": "2025-10-25T00:34:36.178Z",
+    "updatedAt": "2025-10-25T00:34:36.178Z",
+    "status": "Backlog",
+    "labels": [],
+    "attachments": [],
+    "createdBy": "Dan Conger",
+    "createdById": "39eb35b8-f021-4bbf-b7f0-eb5e6888af77",
+    "project": "Todo App MVP",
+    "projectId": "2a4f5a76-0937-4c2b-8e84-8f38150193cc",
+    "team": "Test Team",
+    "teamId": "bfc10670-0280-453c-9a56-2d361e49fbd2"
+}

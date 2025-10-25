@@ -1,0 +1,19 @@
+# AI-Assisted Workflows Installation Log
+# DO NOT DELETE - Used by uninstall script to determine safe removal
+# Generated on: Fri Oct 24 14:56:00 MDT 2025
+# Installation directory: /Users/danielconger/Desktop/misc-code/ai-pm/my-better-t-app/.claude
+
+[PRE_EXISTING_PYTHON_PACKAGES]
+lizard
+ruff
+sqlglot
+detect-secrets
+click
+rich
+platformdirs
+filelock
+watchdog
+
+[NEWLY_INSTALLED_PYTHON_PACKAGES]
+pyyaml
+jinja2

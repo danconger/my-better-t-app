@@ -1,0 +1,194 @@
+{
+  "project_id": "2a4f5a76-0937-4c2b-8e84-8f38150193cc",
+  "project_url": "https://linear.app/enzo-health/project/todo-app-mvp-7ae04e5cc735",
+  "project_name": "Todo App MVP",
+  "cycle_id": null,
+  "project_cycle_info": {
+    "is_time_boxed": false,
+    "project_type": "permanent",
+    "cycle_name": null
+  },
+  "created_issue_ids": [
+    {
+      "id": "e620b039-ad25-4cf6-9994-7725680a145f",
+      "identifier": "TES-1",
+      "title": "Design and implement database schema for tasks, lists, and users",
+      "url": "https://linear.app/enzo-health/issue/TES-1/design-and-implement-database-schema-for-tasks-lists-and-users",
+      "hash": "41054a2a4806f62e6a5723935f86e05fc65734a29d978e6a3ff1a1964ffca53f"
+    },
+    {
+      "id": "c85def29-0fbd-4d7f-9a8d-d8ab5dd0bdbe",
+      "identifier": "TES-2",
+      "title": "Integrate better-auth with organization plugin",
+      "url": "https://linear.app/enzo-health/issue/TES-2/integrate-better-auth-with-organization-plugin",
+      "hash": "7c4645445bf31be01554a6053e897287435a5d788385f1d944bc89a4aec6bd6d"
+    },
+    {
+      "id": "04436ed7-c8c4-4864-a65e-3e4dc3c30a8a",
+      "identifier": "TES-3",
+      "title": "Set up offline-first IndexedDB storage layer",
+      "url": "https://linear.app/enzo-health/issue/TES-3/set-up-offline-first-indexeddb-storage-layer",
+      "hash": "ed8e57fb2ffc54e67431b40802d73723d0c6fd8f69b6ba4dcc1c92874825f098"
+    },
+    {
+      "id": "4794ff71-5eca-4099-b2bb-cf9e62bdab8c",
+      "identifier": "TES-4",
+      "title": "Build user authentication flow with registration and login",
+      "url": "https://linear.app/enzo-health/issue/TES-4/build-user-authentication-flow-with-registration-and-login",
+      "hash": "d36be25f62797be78e4dc8ba57f341c158b099e6e1e6dd4a350ff2299fa0ce56"
+    },
+    {
+      "id": "d56952af-86e1-47a2-b36b-80e7344a0bc3",
+      "identifier": "TES-5",
+      "title": "Create default lists initialization (Inbox, Today, Completed)",
+      "url": "https://linear.app/enzo-health/issue/TES-5/create-default-lists-initialization-inbox-today-completed",
+      "hash": "390d9b020e54b73c14e8f9ce5d659e97539b8b758ecfb5d60b5e598b3062a6cd"
+    },
+    {
+      "id": "e15da7ae-0ac1-429e-b4b3-1650e0304415",
+      "identifier": "TES-6",
+      "title": "Implement inline task creation with keyboard shortcuts",
+      "url": "https://linear.app/enzo-health/issue/TES-6/implement-inline-task-creation-with-keyboard-shortcuts",
+      "hash": "adabc0a0e7d099193c9c747bb48d54b3f5c4076c3721b868fc4f441197825c03"
+    },
+    {
+      "id": "6c1b2986-61f2-48f6-af94-6db256173ce1",
+      "identifier": "TES-7",
+      "title": "Implement task completion toggle with animation",
+      "url": "https://linear.app/enzo-health/issue/TES-7/implement-task-completion-toggle-with-animation",
+      "hash": "153dbc87273cd204abda1d502651ae739f547a470826e397b9b9b3bb8b307049"
+    },
+    {
+      "id": "b377f13a-64ab-4d74-a5a4-1061cb34e017",
+      "identifier": "TES-8",
+      "title": "Build list management CRUD operations",
+      "url": "https://linear.app/enzo-health/issue/TES-8/build-list-management-crud-operations",
+      "hash": "959136a5370599d2b259b2ccc081bdbd077fd91f14b387ba0965574b448420c2"
+    },
+    {
+      "id": "3b892bb6-7d79-46b8-8009-10c3b5019792",
+      "identifier": "TES-9",
+      "title": "Add due date management to tasks",
+      "url": "https://linear.app/enzo-health/issue/TES-9/add-due-date-management-to-tasks",
+      "hash": "8417bacfb25d86c3de1217006b9dcc872be9d3ba71d6b650adabe4d78196160b"
+    },
+    {
+      "id": "d25f2007-0967-4026-b38c-df48cbbb16ad",
+      "identifier": "TES-10",
+      "title": "Implement drag-and-drop task reordering between lists",
+      "url": "https://linear.app/enzo-health/issue/TES-10/implement-drag-and-drop-task-reordering-between-lists",
+      "hash": "f8a61f5af15fc94836e58266f787b7924f9eb2fcd90ca878af4d39f3c53197e8"
+    },
+    {
+      "id": "bc1eabb2-6433-45da-8f98-9cbc71c83864",
+      "identifier": "TES-11",
+      "title": "Build Today view with due today and overdue task filtering",
+      "url": "https://linear.app/enzo-health/issue/TES-11/build-today-view-with-due-today-and-overdue-task-filtering",
+      "hash": "c13ea65e344db14e82398786fc94ecff1fc10f45efe7175150dc625267d25d53"
+    },
+    {
+      "id": "61e9c898-3b7e-4a44-96f9-c24d1620d865",
+      "identifier": "TES-12",
+      "title": "Build Upcoming view with day/week grouping",
+      "url": "https://linear.app/enzo-health/issue/TES-12/build-upcoming-view-with-dayweek-grouping",
+      "hash": "1f5a393d7320c37869224ebe114f6cfff5563c1d10352047e6f6c35ae3fce872"
+    },
+    {
+      "id": "93793b63-f625-4d0a-b050-6b2593414d09",
+      "identifier": "TES-13",
+      "title": "Add completed tasks visibility toggle",
+      "url": "https://linear.app/enzo-health/issue/TES-13/add-completed-tasks-visibility-toggle",
+      "hash": "eb9ce0410b1d3f102fc2c8a6dc9f3548caeb14049200feb003deb981ae743478"
+    },
+    {
+      "id": "d9cb199c-4822-486b-b110-943708e234fe",
+      "identifier": "TES-14",
+      "title": "Implement task progress counter display",
+      "url": "https://linear.app/enzo-health/issue/TES-14/implement-task-progress-counter-display",
+      "hash": "a6240f8d27505f777421d7e40fc13e45c6b2be0b96c717efc28c740a86abed87"
+    },
+    {
+      "id": "7c386133-2f05-46c5-99ba-096a29eab0e5",
+      "identifier": "TES-15",
+      "title": "Create empty state components for lists and tasks",
+      "url": "https://linear.app/enzo-health/issue/TES-15/create-empty-state-components-for-lists-and-tasks",
+      "hash": "718e83420ee443c03bb57b14e4926cf6b25f35bc5a8cb8862fdebd6bb619f8f1"
+    },
+    {
+      "id": "fb60451d-0f32-438c-816f-aa8b37b8d032",
+      "identifier": "TES-16",
+      "title": "Implement minimal single-column UI layout",
+      "url": "https://linear.app/enzo-health/issue/TES-16/implement-minimal-single-column-ui-layout",
+      "hash": "249bd5b8b612f9d2818f4211752e349e7a6b0409e1d3d9b0a7ffe946ceb37120"
+    },
+    {
+      "id": "f1b8ec7e-1a0a-435a-8afa-c798ab33b2c1",
+      "identifier": "TES-17",
+      "title": "Build offline-first sync engine with last-write-wins",
+      "url": "https://linear.app/enzo-health/issue/TES-17/build-offline-first-sync-engine-with-last-write-wins",
+      "hash": "19b9dd40707b580890071d757152b0395b629641ded23b771c513aca3a9a9c27"
+    },
+    {
+      "id": "0f2d254f-0d58-4ef2-95e3-21f0ad3c6936",
+      "identifier": "TES-18",
+      "title": "Optimize performance to meet <1.5s task creation and <2s load targets",
+      "url": "https://linear.app/enzo-health/issue/TES-18/optimize-performance-to-meet-15s-task-creation-and-2s-load-targets",
+      "hash": "78707e8113a02a00d45b299ee9ff4bf31b687e9a6e63c6b8f5e845986dacd90f"
+    },
+    {
+      "id": "2dc921b1-5be9-4387-ba66-123296af80aa",
+      "identifier": "TES-19",
+      "title": "Validate multi-device sync with conflict scenarios",
+      "url": "https://linear.app/enzo-health/issue/TES-19/validate-multi-device-sync-with-conflict-scenarios",
+      "hash": "c9a82c383c8f012d8e963769524e79cf2e107a1118e98d989e67c8538007e737"
+    },
+    {
+      "id": "19c21ab5-a6f2-4f34-b5ca-440e252f2408",
+      "identifier": "TES-20",
+      "title": "End-to-end onboarding flow validation",
+      "url": "https://linear.app/enzo-health/issue/TES-20/end-to-end-onboarding-flow-validation",
+      "hash": "226b0114e8c5f4bafd2dd9c2ed747554638cb2dfb2f875ef5f2c4cdf88ce0b4a"
+    }
+  ],
+  "skipped_issue_ids": [],
+  "duplicate_detection_summary": {
+    "total_searched": 0,
+    "duplicates_found": 0,
+    "duplicates_skipped": 0,
+    "threshold_used": 0.8,
+    "enabled": false,
+    "reason": "New project - duplicate detection not required"
+  },
+  "hash_index": {
+    "41054a2a4806f62e6a5723935f86e05fc65734a29d978e6a3ff1a1964ffca53f": "e620b039-ad25-4cf6-9994-7725680a145f",
+    "7c4645445bf31be01554a6053e897287435a5d788385f1d944bc89a4aec6bd6d": "c85def29-0fbd-4d7f-9a8d-d8ab5dd0bdbe",
+    "ed8e57fb2ffc54e67431b40802d73723d0c6fd8f69b6ba4dcc1c92874825f098": "04436ed7-c8c4-4864-a65e-3e4dc3c30a8a",
+    "d36be25f62797be78e4dc8ba57f341c158b099e6e1e6dd4a350ff2299fa0ce56": "4794ff71-5eca-4099-b2bb-cf9e62bdab8c",
+    "390d9b020e54b73c14e8f9ce5d659e97539b8b758ecfb5d60b5e598b3062a6cd": "d56952af-86e1-47a2-b36b-80e7344a0bc3",
+    "adabc0a0e7d099193c9c747bb48d54b3f5c4076c3721b868fc4f441197825c03": "e15da7ae-0ac1-429e-b4b3-1650e0304415",
+    "153dbc87273cd204abda1d502651ae739f547a470826e397b9b9b3bb8b307049": "6c1b2986-61f2-48f6-af94-6db256173ce1",
+    "959136a5370599d2b259b2ccc081bdbd077fd91f14b387ba0965574b448420c2": "b377f13a-64ab-4d74-a5a4-1061cb34e017",
+    "8417bacfb25d86c3de1217006b9dcc872be9d3ba71d6b650adabe4d78196160b": "3b892bb6-7d79-46b8-8009-10c3b5019792",
+    "f8a61f5af15fc94836e58266f787b7924f9eb2fcd90ca878af4d39f3c53197e8": "d25f2007-0967-4026-b38c-df48cbbb16ad",
+    "c13ea65e344db14e82398786fc94ecff1fc10f45efe7175150dc625267d25d53": "bc1eabb2-6433-45da-8f98-9cbc71c83864",
+    "1f5a393d7320c37869224ebe114f6cfff5563c1d10352047e6f6c35ae3fce872": "61e9c898-3b7e-4a44-96f9-c24d1620d865",
+    "eb9ce0410b1d3f102fc2c8a6dc9f3548caeb14049200feb003deb981ae743478": "93793b63-f625-4d0a-b050-6b2593414d09",
+    "a6240f8d27505f777421d7e40fc13e45c6b2be0b96c717efc28c740a86abed87": "d9cb199c-4822-486b-b110-943708e234fe",
+    "718e83420ee443c03bb57b14e4926cf6b25f35bc5a8cb8862fdebd6bb619f8f1": "7c386133-2f05-46c5-99ba-096a29eab0e5",
+    "249bd5b8b612f9d2818f4211752e349e7a6b0409e1d3d9b0a7ffe946ceb37120": "fb60451d-0f32-438c-816f-aa8b37b8d032",
+    "19b9dd40707b580890071d757152b0395b629641ded23b771c513aca3a9a9c27": "f1b8ec7e-1a0a-435a-8afa-c798ab33b2c1",
+    "78707e8113a02a00d45b299ee9ff4bf31b687e9a6e63c6b8f5e845986dacd90f": "0f2d254f-0d58-4ef2-95e3-21f0ad3c6936",
+    "c9a82c383c8f012d8e963769524e79cf2e107a1118e98d989e67c8538007e737": "2dc921b1-5be9-4387-ba66-123296af80aa",
+    "226b0114e8c5f4bafd2dd9c2ed747554638cb2dfb2f875ef5f2c4cdf88ce0b4a": "19c21ab5-a6f2-4f34-b5ca-440e252f2408"
+  },
+  "verification_warnings": [],
+  "execution_metadata": {
+    "status": "SUCCESS",
+    "timestamp": "2025-10-25T00:34:36.178Z",
+    "total_issues_created": 20,
+    "total_issues_skipped": 0,
+    "execution_time_seconds": 30,
+    "plan_version": 3,
+    "artifact_hash": "a37fdda2c526789a89ea0db6542eaced75fe2b12de5015a7da0a23990cd261cc"
+  }
+}

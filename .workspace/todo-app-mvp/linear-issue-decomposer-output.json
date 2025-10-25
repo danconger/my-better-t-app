@@ -1,0 +1,332 @@
+{
+  "issues": [
+    {
+      "id": "ISS-001",
+      "provisional_title": "Design and implement database schema for tasks, lists, and users",
+      "category": "foundation",
+      "rationale": "Establishes core data models required by all features; flat schema for speed per constraints",
+      "parent": null,
+      "deps": [],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Create flat database schema with tasks (id, title, due_date, list_id, completed, user_id), lists (id, name, user_id, org_id), and user relationships",
+        "Requirements": [
+          "Each task has fields for title, optional due date, and list",
+          "Lists persist across sessions and sync across devices",
+          "Keep schema flat for clarity and speed",
+          "Avoid nested subtasks or attachments in v1"
+        ]
+      }
+    },
+    {
+      "id": "ISS-002",
+      "provisional_title": "Integrate better-auth with organization plugin",
+      "category": "foundation",
+      "rationale": "Enables multi-tenant authentication as clarified by user; prerequisite for all user-scoped features",
+      "parent": null,
+      "deps": [],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Configure better-auth authentication provider with organization plugin to support multi-tenant user registration and login",
+        "Requirements": [
+          "Users must create account using better-auth before adding tasks",
+          "Use better-auth organization plugin for multi-tenant support"
+        ]
+      }
+    },
+    {
+      "id": "ISS-003",
+      "provisional_title": "Set up offline-first IndexedDB storage layer",
+      "category": "foundation",
+      "rationale": "Provides local persistence foundation for offline-first architecture; required before sync engine",
+      "parent": null,
+      "deps": ["ISS-001"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Implement IndexedDB storage abstraction for tasks and lists with read/write operations",
+        "Requirements": [
+          "Offline-first design using IndexedDB or local cache",
+          "No data loss when switching between devices"
+        ]
+      }
+    },
+    {
+      "id": "ISS-004",
+      "provisional_title": "Build user authentication flow with registration and login",
+      "category": "feature",
+      "rationale": "Implements account-first onboarding as clarified; gates access to task management",
+      "parent": null,
+      "deps": ["ISS-002"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Create registration and login UI flows using better-auth with form validation and error handling",
+        "Requirements": [
+          "Users must create account using better-auth before adding tasks",
+          "Launch a clean MVP with zero learning curve",
+          "80% of users complete first task within 2 minutes of sign-up"
+        ]
+      }
+    },
+    {
+      "id": "ISS-005",
+      "provisional_title": "Create default lists initialization (Inbox, Today, Completed)",
+      "category": "feature",
+      "rationale": "Provides foundational list structure required by all task management features",
+      "parent": null,
+      "deps": ["ISS-001", "ISS-003"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Auto-create Inbox, Today, and Completed lists on user account creation with proper seeding logic",
+        "Requirements": [
+          "Default lists: Inbox, Today, Completed",
+          "Lists persist across sessions and sync across devices"
+        ]
+      }
+    },
+    {
+      "id": "ISS-006",
+      "provisional_title": "Implement inline task creation with keyboard shortcuts",
+      "category": "feature",
+      "rationale": "Core task capture capability; highest priority for user value and onboarding success metric",
+      "parent": null,
+      "deps": ["ISS-001", "ISS-003", "ISS-005"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Build inline task input bar with Cmd+N shortcut, Enter to add, non-blocking form submission",
+        "Requirements": [
+          "Add tasks inline via input bar or shortcut key (Cmd+N)",
+          "Adding a task is non-blocking — user can immediately add the next one",
+          "Time to first task added: <1.5s",
+          "Create and organize tasks in seconds, not minutes"
+        ]
+      }
+    },
+    {
+      "id": "ISS-007",
+      "provisional_title": "Implement task completion toggle with animation",
+      "category": "feature",
+      "rationale": "Core task completion flow; provides immediate user feedback and progress visualization",
+      "parent": null,
+      "deps": ["ISS-006"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Add one-click checkbox toggle with gray-out animation and completion state persistence",
+        "Requirements": [
+          "One-click checkbox toggling with subtle animation feedback",
+          "Completed tasks visually differentiate (gray out + subtle check animation)",
+          "Subtle micro-interactions for add/complete actions"
+        ]
+      }
+    },
+    {
+      "id": "ISS-008",
+      "provisional_title": "Build list management CRUD operations",
+      "category": "feature",
+      "rationale": "Enables user-defined organization beyond default lists; supports context separation",
+      "parent": null,
+      "deps": ["ISS-005"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Implement create, rename, and delete operations for user-defined lists with validation",
+        "Requirements": [
+          "Users can create, rename, and delete lists",
+          "Lists persist across sessions and sync across devices"
+        ]
+      }
+    },
+    {
+      "id": "ISS-009",
+      "provisional_title": "Add due date management to tasks",
+      "category": "feature",
+      "rationale": "Enables time-based prioritization and smart view filtering",
+      "parent": null,
+      "deps": ["ISS-006"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Add optional due date field to task creation and editing with date picker UI",
+        "Requirements": [
+          "Each task optionally includes a due date",
+          "Each task has fields for title, optional due date, and list",
+          "Tasks without due dates remain in Inbox"
+        ]
+      }
+    },
+    {
+      "id": "ISS-010",
+      "provisional_title": "Implement drag-and-drop task reordering between lists",
+      "category": "feature",
+      "rationale": "Provides intuitive task organization and list management; supports flexible workflows",
+      "parent": null,
+      "deps": ["ISS-006", "ISS-008"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Add drag-and-drop functionality for reordering tasks within and across lists",
+        "Requirements": [
+          "Tasks are easily dragged between lists",
+          "Create and organize tasks in seconds, not minutes"
+        ]
+      }
+    },
+    {
+      "id": "ISS-011",
+      "provisional_title": "Build Today view with due today and overdue task filtering",
+      "category": "feature",
+      "rationale": "Surfaces time-critical tasks; supports daily planning workflow",
+      "parent": null,
+      "deps": ["ISS-009"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Create Today view that auto-populates with tasks due today or overdue with real-time filtering",
+        "Requirements": [
+          "Today auto-populates tasks due today or overdue",
+          "Display remaining vs. completed count in Today view for motivation"
+        ]
+      }
+    },
+    {
+      "id": "ISS-012",
+      "provisional_title": "Build Upcoming view with day/week grouping",
+      "category": "feature",
+      "rationale": "Enables forward planning beyond today; provides task pipeline visibility",
+      "parent": null,
+      "deps": ["ISS-009"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Create Upcoming view that groups tasks by day and week with collapsible sections",
+        "Requirements": [
+          "Upcoming groups tasks by day/week"
+        ]
+      }
+    },
+    {
+      "id": "ISS-013",
+      "provisional_title": "Add completed tasks visibility toggle",
+      "category": "feature",
+      "rationale": "Reduces visual clutter while maintaining access to completion history",
+      "parent": null,
+      "deps": ["ISS-007"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Implement show/hide toggle for completed tasks with persistence of user preference",
+        "Requirements": [
+          "Allow users to toggle between hiding or showing completed tasks"
+        ]
+      }
+    },
+    {
+      "id": "ISS-014",
+      "provisional_title": "Implement task progress counter display",
+      "category": "feature",
+      "rationale": "Provides motivational feedback and daily achievement visualization",
+      "parent": null,
+      "deps": ["ISS-007", "ISS-011"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Display remaining vs completed task count in Today view with dynamic updates",
+        "Requirements": [
+          "Display remaining vs. completed count in Today view for motivation"
+        ]
+      }
+    },
+    {
+      "id": "ISS-015",
+      "provisional_title": "Create empty state components for lists and tasks",
+      "category": "feature",
+      "rationale": "Guides new users toward first action; reduces onboarding friction",
+      "parent": null,
+      "deps": ["ISS-006"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Design and implement empty state UI prompts for empty lists encouraging task creation",
+        "Requirements": [
+          "Empty states encourage usage (Add your first task)",
+          "Launch a clean MVP with zero learning curve"
+        ]
+      }
+    },
+    {
+      "id": "ISS-016",
+      "provisional_title": "Implement minimal single-column UI layout",
+      "category": "feature",
+      "rationale": "Establishes core visual structure aligned with simplicity constraints",
+      "parent": null,
+      "deps": [],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Build single-column responsive layout with neutral color palette and minimal iconography",
+        "Requirements": [
+          "Single-column layout focused on task text input",
+          "Neutral color palette",
+          "Minimal icons, keyboard-friendly interface"
+        ]
+      }
+    },
+    {
+      "id": "ISS-017",
+      "provisional_title": "Build offline-first sync engine with last-write-wins",
+      "category": "feature",
+      "rationale": "Enables cross-device reliability and conflict resolution per clarifications",
+      "parent": null,
+      "deps": ["ISS-003"],
+      "risk": "high",
+      "initial_sections": {
+        "Task Objective": "Implement background sync engine with last-write-wins conflict resolution and change tracking",
+        "Requirements": [
+          "Background sync when reconnected",
+          "Last-write-wins conflict resolution for offline sync conflicts",
+          "No data loss when switching between devices",
+          "Minimal network calls for low data consumption"
+        ]
+      }
+    },
+    {
+      "id": "ISS-018",
+      "provisional_title": "Optimize performance to meet <1.5s task creation and <2s load targets",
+      "category": "risk",
+      "rationale": "Validates critical performance requirements; identifies optimization opportunities",
+      "parent": null,
+      "deps": ["ISS-006", "ISS-016", "ISS-017"],
+      "risk": "medium",
+      "initial_sections": {
+        "Task Objective": "Profile and optimize app to achieve <1.5s time to first task and <2s load time on 3G",
+        "Requirements": [
+          "Time to first task added: <1.5s",
+          "App load time: <2s on 3G connection",
+          "Create and organize tasks in seconds, not minutes"
+        ]
+      }
+    },
+    {
+      "id": "ISS-019",
+      "provisional_title": "Validate multi-device sync with conflict scenarios",
+      "category": "risk",
+      "rationale": "Tests conflict resolution under realistic offline editing scenarios",
+      "parent": null,
+      "deps": ["ISS-017"],
+      "risk": "high",
+      "initial_sections": {
+        "Task Objective": "Test multi-device concurrent editing scenarios to verify last-write-wins and data integrity",
+        "Requirements": [
+          "No data loss when switching between devices",
+          "Last-write-wins conflict resolution for offline sync conflicts"
+        ]
+      }
+    },
+    {
+      "id": "ISS-020",
+      "provisional_title": "End-to-end onboarding flow validation",
+      "category": "meta",
+      "rationale": "Validates complete user journey from signup to first task completion against success metric",
+      "parent": null,
+      "deps": ["ISS-004", "ISS-006", "ISS-015"],
+      "risk": null,
+      "initial_sections": {
+        "Task Objective": "Test complete onboarding flow to validate 80% of users complete first task within 2 minutes",
+        "Requirements": [
+          "80% of users complete first task within 2 minutes of sign-up",
+          "Launch a clean MVP with zero learning curve"
+        ]
+      }
+    }
+  ]
+}

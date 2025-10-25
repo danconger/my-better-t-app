@@ -1,0 +1,229 @@
+{
+  "findings": [
+    {
+      "severity": "warning",
+      "code": "UNUSED_GLOSSARY",
+      "message": "Glossary term \"cognitive overhead\" not found in any issue",
+      "issue_id": null
+    },
+    {
+      "severity": "warning",
+      "code": "UNUSED_GLOSSARY",
+      "message": "Glossary term \"localstorage\" not found in any issue",
+      "issue_id": null
+    },
+    {
+      "severity": "warning",
+      "code": "UNUSED_GLOSSARY",
+      "message": "Glossary term \"task paralysis\" not found in any issue",
+      "issue_id": null
+    }
+  ],
+  "label_assignments": [
+    {
+      "issue_id": "ISS-001",
+      "labels": [
+        "planning:linear",
+        "type:foundation"
+      ]
+    },
+    {
+      "issue_id": "ISS-002",
+      "labels": [
+        "planning:linear",
+        "type:foundation"
+      ]
+    },
+    {
+      "issue_id": "ISS-003",
+      "labels": [
+        "planning:linear",
+        "type:foundation"
+      ]
+    },
+    {
+      "issue_id": "ISS-004",
+      "labels": [
+        "planning:linear",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-005",
+      "labels": [
+        "planning:linear",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-006",
+      "labels": [
+        "planning:linear",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-007",
+      "labels": [
+        "planning:linear",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-008",
+      "labels": [
+        "planning:linear",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-009",
+      "labels": [
+        "planning:linear",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-010",
+      "labels": [
+        "planning:linear",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-011",
+      "labels": [
+        "planning:linear",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-012",
+      "labels": [
+        "planning:linear",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-013",
+      "labels": [
+        "planning:linear",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-014",
+      "labels": [
+        "planning:linear",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-015",
+      "labels": [
+        "planning:linear",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-016",
+      "labels": [
+        "planning:linear",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-017",
+      "labels": [
+        "planning:linear",
+        "risk:high",
+        "type:feature"
+      ]
+    },
+    {
+      "issue_id": "ISS-018",
+      "labels": [
+        "planning:linear",
+        "risk:medium",
+        "type:risk"
+      ]
+    },
+    {
+      "issue_id": "ISS-019",
+      "labels": [
+        "planning:linear",
+        "risk:high",
+        "type:risk"
+      ]
+    },
+    {
+      "issue_id": "ISS-020",
+      "labels": [
+        "planning:linear",
+        "type:meta"
+      ]
+    }
+  ],
+  "dependency_suggestions": [
+    {
+      "from": "ISS-008",
+      "to": "ISS-001",
+      "reason": "Both issues reference \"list\""
+    },
+    {
+      "from": "ISS-010",
+      "to": "ISS-001",
+      "reason": "Both issues reference \"list\""
+    },
+    {
+      "from": "ISS-015",
+      "to": "ISS-001",
+      "reason": "Both issues reference \"list\""
+    },
+    {
+      "from": "ISS-010",
+      "to": "ISS-005",
+      "reason": "Both issues reference \"list\""
+    },
+    {
+      "from": "ISS-015",
+      "to": "ISS-005",
+      "reason": "Both issues reference \"list\""
+    },
+    {
+      "from": "ISS-015",
+      "to": "ISS-008",
+      "reason": "Both issues reference \"list\""
+    },
+    {
+      "from": "ISS-015",
+      "to": "ISS-010",
+      "reason": "Both issues reference \"list\""
+    },
+    {
+      "from": "ISS-007",
+      "to": "ISS-001",
+      "reason": "Both issues reference \"task\""
+    },
+    {
+      "from": "ISS-009",
+      "to": "ISS-001",
+      "reason": "Both issues reference \"task\""
+    },
+    {
+      "from": "ISS-010",
+      "to": "ISS-001",
+      "reason": "Both issues reference \"task\""
+    }
+  ],
+  "readiness": {
+    "ready": true,
+    "pending_steps": [],
+    "advisories": [
+      "Some glossary terms are unused; verify terminology"
+    ],
+    "requires_split": false,
+    "plan_hash": "a37fdda2c526789a89ea0db6542eaced75fe2b12de5015a7da0a23990cd261cc",
+    "timestamp": "2025-10-24T22:22:59.224Z"
+  }
+}

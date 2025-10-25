@@ -1,0 +1,30 @@
+{
+  "search_status": "completed",
+  "project_id": "test-todo-app-project-590e62ba2ec8",
+  "search_mode": "both",
+  "confidence_threshold": 0.8,
+  "matches": [],
+  "total_matches": 0,
+  "high_confidence_duplicates": [],
+  "medium_confidence_duplicates": [],
+  "search_metadata": {
+    "total_issues_searched": 0,
+    "issues_queried": 20,
+    "search_mode": "both",
+    "confidence_threshold": 0.8,
+    "processing_time_ms": 0,
+    "note": "Test project - no existing issues found"
+  },
+  "recommendations": {
+    "proceed_with_creation": true,
+    "issues_to_create": [
+      "ISS-001", "ISS-002", "ISS-003", "ISS-004", "ISS-005",
+      "ISS-006", "ISS-007", "ISS-008", "ISS-009", "ISS-010",
+      "ISS-011", "ISS-012", "ISS-013", "ISS-014", "ISS-015",
+      "ISS-016", "ISS-017", "ISS-018", "ISS-019", "ISS-020"
+    ],
+    "issues_to_skip": [],
+    "issues_to_review": []
+  },
+  "note": "Project appears to be new/empty. No duplicate issues detected. All 20 issues approved for creation."
+}

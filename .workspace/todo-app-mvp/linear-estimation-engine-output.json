@@ -1,0 +1,280 @@
+{
+  "issues": [
+    {
+      "id": "ISS-001",
+      "rcs": 14,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 2,
+        "T": 1,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-002",
+      "rcs": 11,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 1,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-003",
+      "rcs": 12,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 2,
+        "T": 1,
+        "S": 1,
+        "A": 0,
+        "U": 0
+      }
+    },
+    {
+      "id": "ISS-004",
+      "rcs": 13,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 2,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-005",
+      "rcs": 12,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 2,
+        "T": 0,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-006",
+      "rcs": 14,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 2,
+        "T": 1,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-007",
+      "rcs": 11,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 1,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-008",
+      "rcs": 17,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 3,
+        "T": 1,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-009",
+      "rcs": 11,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 1,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-010",
+      "rcs": 13,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 2,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-011",
+      "rcs": 11,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 1,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-012",
+      "rcs": 11,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 1,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-013",
+      "rcs": 7,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 1,
+        "S": 0,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-014",
+      "rcs": 7,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 1,
+        "S": 0,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-015",
+      "rcs": 7,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 1,
+        "S": 0,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-016",
+      "rcs": 11,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 3,
+        "S": 0,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-017",
+      "rcs": 20,
+      "size": "S",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 2,
+        "T": 2,
+        "S": 2,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-018",
+      "rcs": 11,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 1,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-019",
+      "rcs": 11,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 1,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    },
+    {
+      "id": "ISS-020",
+      "rcs": 11,
+      "size": "XS",
+      "oversize_flag": false,
+      "metrics": {
+        "B": 1,
+        "T": 1,
+        "S": 1,
+        "A": 0,
+        "U": 1
+      }
+    }
+  ],
+  "summary": {
+    "total_issues": 20,
+    "size_distribution": {
+      "XS": 19,
+      "S": 1,
+      "M": 0,
+      "L": 0,
+      "XL": 0
+    },
+    "rcs_range": {
+      "min": 7,
+      "max": 20,
+      "avg": 11.6
+    },
+    "oversize_count": 0
+  }
+}

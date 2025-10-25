@@ -1,0 +1,104 @@
+{
+  "task_objective": "Build a minimal, fast, cross-platform todo app that enables users to capture, organize, and complete tasks with zero learning curve and offline-first reliability",
+  "purpose": "Help users stay organized without overthinking organization by providing a lightweight task management tool that reduces cognitive overhead and task paralysis through speed and simplicity",
+  "affected_users": [
+    "early-stage-startup-founders",
+    "freelancers",
+    "people-switching-from-complex-tools",
+    "professionals",
+    "solo-operators",
+    "students"
+  ],
+  "requirements": [
+    "80% of users complete first task within 2 minutes of sign-up",
+    "Add tasks inline via input bar or shortcut key (Cmd+N)",
+    "Adding a task is non-blocking — user can immediately add the next one",
+    "Allow users to toggle between hiding or showing completed tasks",
+    "App load time: <2s on 3G connection",
+    "Background sync when reconnected",
+    "Completed tasks visually differentiate (gray out + subtle check animation)",
+    "Create and organize tasks in seconds, not minutes",
+    "Display remaining vs. completed count in Today view for motivation",
+    "Each task has fields for title, optional due date, and list",
+    "Each task optionally includes a due date",
+    "Empty states encourage usage (Add your first task)",
+    "Lists persist across sessions and sync across devices",
+    "Minimal network calls for low data consumption",
+    "No data loss when switching between devices",
+    "Offline-first design using IndexedDB or local cache",
+    "One-click checkbox toggling with subtle animation feedback",
+    "Tasks are easily dragged between lists",
+    "Tasks can be added inline via the input bar or shortcut key (Cmd+N)",
+    "Tasks without due dates remain in Inbox",
+    "Time to first task added: <1.5s",
+    "Today auto-populates tasks due today or overdue",
+    "Upcoming groups tasks by day/week",
+    "Users can create, rename, and delete lists",
+    "Users must create account using better-auth before adding tasks",
+    "Use better-auth organization plugin for multi-tenant support"
+  ],
+  "constraints": [
+    "Avoid nested subtasks or attachments in v1",
+    "Default lists: Inbox, Today, Completed",
+    "Defer custom recurrence patterns to v2",
+    "Keep schema flat for clarity and speed",
+    "Last-write-wins conflict resolution for offline sync conflicts",
+    "Launch a clean MVP with zero learning curve",
+    "Minimal icons, keyboard-friendly interface",
+    "Neutral color palette",
+    "Simple recurrence settings: daily, weekly, monthly",
+    "Single-column layout focused on task text input",
+    "Subtle micro-interactions for add/complete actions"
+  ],
+  "assumptions": [
+    "50% retention after 7 days",
+    "Average daily task completions per active user",
+    "Design for offline-first reliability",
+    "Reduce context switching between tools",
+    "Users want a lightweight, fast, cross-platform todo app"
+  ],
+  "glossary_terms": [
+    {
+      "term": "Cognitive Overhead",
+      "definition": ""
+    },
+    {
+      "term": "IndexedDB",
+      "definition": ""
+    },
+    {
+      "term": "LocalStorage",
+      "definition": ""
+    },
+    {
+      "term": "MVP",
+      "definition": ""
+    },
+    {
+      "term": "Offline-First",
+      "definition": ""
+    },
+    {
+      "term": "Task Paralysis",
+      "definition": ""
+    }
+  ],
+  "open_questions": [],
+  "clarifications": [
+    {
+      "question": "Should users create an account before adding tasks?",
+      "answer": "Yes, users should create an account before adding tasks using better-auth with organization plugin support",
+      "timestamp": "2025-10-24"
+    },
+    {
+      "question": "How to handle conflicts when editing same list offline?",
+      "answer": "Use last-write-wins conflict resolution strategy",
+      "timestamp": "2025-10-24"
+    }
+  ],
+  "raw_length": 7891,
+  "normalization": {
+    "hash_raw": "a8f3e2d1c5b4a9f7e6d8c2b1a5f4e3d2c1b9a8f7e6d5c4b3a2f1e9d8c7b6a5f4",
+    "hash_normalized": "b9e4f3d2c6b5a1f8e7d9c3b2a6f5e4d3c2b1a9f8e7d6c5b4a3f2e1d9c8b7a6f5"
+  }
+}

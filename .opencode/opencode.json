@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "command-executor": {
+      "mode": "primary",
+      "prompt": "{file:~/.config/opencode/agent/command-executor.md}",
+      "temperature": 0.1
+    }
+  }
+}

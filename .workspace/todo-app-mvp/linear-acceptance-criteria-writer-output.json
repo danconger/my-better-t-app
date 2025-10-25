@@ -1,0 +1,206 @@
+{
+  "issues": [
+    {
+      "id": "ISS-001",
+      "acceptance_criteria": [
+        "Given a new installation, when schema is initialized, then tasks table exists with columns: id, title, due_date, list_id, completed, user_id",
+        "Given a new installation, when schema is initialized, then lists table exists with columns: id, name, user_id, org_id",
+        "Given task creation, when task is saved, then all foreign key constraints to lists and users are enforced",
+        "Given schema design, when reviewed, then no nested JSON or array columns exist (flat schema constraint met)",
+        "Given migration execution, when complete, then schema version is recorded in migrations table"
+      ]
+    },
+    {
+      "id": "ISS-002",
+      "acceptance_criteria": [
+        "Given better-auth package, when installed, then organization plugin is configured in auth config",
+        "Given auth initialization, when app starts, then better-auth provider is available for authentication calls",
+        "Given organization plugin, when user registers, then org_id is captured and stored with user record",
+        "Given auth configuration, when tested, then multi-tenant user isolation is verified"
+      ]
+    },
+    {
+      "id": "ISS-003",
+      "acceptance_criteria": [
+        "Given IndexedDB, when storage layer initializes, then tasks and lists object stores are created",
+        "Given a task, when written to IndexedDB, then read operation returns identical task data",
+        "Given a list, when written to IndexedDB, then read operation returns identical list data",
+        "Given offline mode, when write operations occur, then data persists after app restart",
+        "Given storage abstraction, when queried, then all CRUD operations (create, read, update, delete) succeed"
+      ]
+    },
+    {
+      "id": "ISS-004",
+      "acceptance_criteria": [
+        "Given registration form, when valid credentials submitted, then better-auth creates user account",
+        "Given registration form, when invalid email provided, then validation error displays",
+        "Given login form, when valid credentials submitted, then user is authenticated and redirected to app",
+        "Given login form, when invalid credentials submitted, then error message displays without exposing details",
+        "Given auth flow, when user not authenticated, then task management views are inaccessible",
+        "Given registration, when account created, then user can immediately login with same credentials"
+      ]
+    },
+    {
+      "id": "ISS-005",
+      "acceptance_criteria": [
+        "Given user account creation, when completed, then Inbox list is auto-created for user",
+        "Given user account creation, when completed, then Today list is auto-created for user",
+        "Given user account creation, when completed, then Completed list is auto-created for user",
+        "Given default lists, when queried, then all three lists persist across app restarts",
+        "Given default lists, when inspected, then each list has correct name and is linked to user org_id"
+      ]
+    },
+    {
+      "id": "ISS-006",
+      "acceptance_criteria": [
+        "Given task input bar, when user types title and presses Enter, then task is created in current list",
+        "Given keyboard focus anywhere, when Cmd+N pressed, then task input bar receives focus",
+        "Given task submission, when Enter pressed, then input clears immediately for next task (non-blocking)",
+        "Given task creation, when measured, then time from input focus to task visible is <1.5s",
+        "Given task input bar, when empty title submitted, then validation prevents creation",
+        "Given multiple rapid tasks, when created sequentially, then all tasks persist without data loss"
+      ]
+    },
+    {
+      "id": "ISS-007",
+      "acceptance_criteria": [
+        "Given uncompleted task, when checkbox clicked, then task marked completed with gray-out animation",
+        "Given completed task, when checkbox clicked, then task marked uncompleted and returns to normal style",
+        "Given task completion toggle, when executed, then completion state persists after app restart",
+        "Given completion animation, when triggered, then subtle check animation plays within 300ms",
+        "Given completed task, when rendered, then text displays gray with strikethrough styling"
+      ]
+    },
+    {
+      "id": "ISS-008",
+      "acceptance_criteria": [
+        "Given list management UI, when user creates new list, then list appears with user-provided name",
+        "Given existing list, when user renames, then list name updates and persists across sessions",
+        "Given custom list, when user deletes, then list and confirmation modal shown before deletion",
+        "Given default lists (Inbox, Today, Completed), when delete attempted, then operation is prevented",
+        "Given list creation, when duplicate name entered, then validation error displays",
+        "Given lists, when queried after creation, then lists persist and sync across devices"
+      ]
+    },
+    {
+      "id": "ISS-009",
+      "acceptance_criteria": [
+        "Given task creation, when due date selected via date picker, then due date saved with task",
+        "Given task editing, when due date changed, then updated date persists",
+        "Given task without due date, when saved, then task appears in Inbox list",
+        "Given task with due date, when cleared, then task moves to Inbox",
+        "Given date picker, when opened, then calendar UI displays with current date highlighted",
+        "Given due date field, when left empty, then task creation succeeds (optional field constraint)"
+      ]
+    },
+    {
+      "id": "ISS-010",
+      "acceptance_criteria": [
+        "Given task in list A, when dragged to list B, then task moves to list B and persists",
+        "Given tasks in same list, when dragged to reorder, then new order persists after app restart",
+        "Given drag operation, when started, then visual drag preview displays",
+        "Given invalid drop target, when task released, then task returns to original position",
+        "Given drag-and-drop, when completed, then operation completes in <500ms for responsiveness"
+      ]
+    },
+    {
+      "id": "ISS-011",
+      "acceptance_criteria": [
+        "Given tasks with today's date, when Today view opened, then all tasks due today are visible",
+        "Given tasks with past due dates, when Today view opened, then overdue tasks are visible",
+        "Given tasks due in future, when Today view opened, then future tasks are not displayed",
+        "Given Today view, when current date changes, then view auto-updates to show new today's tasks",
+        "Given Today view, when task marked complete, then count updates in real-time"
+      ]
+    },
+    {
+      "id": "ISS-012",
+      "acceptance_criteria": [
+        "Given Upcoming view, when opened, then tasks are grouped by day with date headers",
+        "Given Upcoming view, when multiple days present, then groups displayed in chronological order",
+        "Given tasks in future weeks, when Upcoming view opened, then week groupings displayed",
+        "Given date grouping, when clicked, then group expands/collapses with smooth animation",
+        "Given Upcoming view, when no future tasks exist, then empty state message displays"
+      ]
+    },
+    {
+      "id": "ISS-013",
+      "acceptance_criteria": [
+        "Given completed tasks visible, when toggle clicked, then completed tasks hide",
+        "Given completed tasks hidden, when toggle clicked, then completed tasks show",
+        "Given toggle preference, when set, then preference persists across app sessions",
+        "Given toggle state, when changed, then transition animates smoothly over 200ms"
+      ]
+    },
+    {
+      "id": "ISS-014",
+      "acceptance_criteria": [
+        "Given Today view, when opened, then remaining task count displays",
+        "Given Today view, when opened, then completed task count displays",
+        "Given task completion, when toggled, then both counts update immediately without page refresh",
+        "Given progress counter, when all tasks complete, then motivational message displays"
+      ]
+    },
+    {
+      "id": "ISS-015",
+      "acceptance_criteria": [
+        "Given empty list, when viewed, then 'Add your first task' message displays",
+        "Given empty state, when task created, then empty state is replaced with task list",
+        "Given new user account, when first login, then empty state encourages task creation",
+        "Given empty state message, when displayed, then message is clear and actionable (<120 chars)"
+      ]
+    },
+    {
+      "id": "ISS-016",
+      "acceptance_criteria": [
+        "Given app layout, when rendered, then single-column layout displays centered on screen",
+        "Given layout design, when inspected, then neutral color palette (grays, whites) is used",
+        "Given UI elements, when counted, then minimal iconography is present (≤5 unique icons)",
+        "Given keyboard navigation, when Tab pressed, then focus moves logically through interactive elements",
+        "Given responsive design, when screen <768px, then layout remains single-column and readable"
+      ]
+    },
+    {
+      "id": "ISS-017",
+      "acceptance_criteria": [
+        "Given offline changes, when network reconnects, then background sync initiates automatically",
+        "Given concurrent edits on two devices, when synced, then last-write-wins resolution applies",
+        "Given sync conflict, when resolved, then no data loss occurs (both versions logged)",
+        "Given sync operation, when executing, then network calls are batched to minimize requests",
+        "Given change tracking, when local edits made, then changes queued for sync with timestamps",
+        "Given sync failure, when detected, then exponential backoff retry strategy activates",
+        "Given IndexedDB changes, when network available, then changes push to API within 5s"
+      ]
+    },
+    {
+      "id": "ISS-018",
+      "acceptance_criteria": [
+        "Given app load, when measured on simulated 3G, then load time is <2s",
+        "Given task creation, when measured from input submit to UI update, then latency is <1.5s",
+        "Given performance profiling, when executed, then no single operation blocks UI >100ms",
+        "Given bundle size, when analyzed, then JavaScript bundle is <500KB gzipped",
+        "Given optimization, when complete, then Lighthouse performance score is ≥90"
+      ]
+    },
+    {
+      "id": "ISS-019",
+      "acceptance_criteria": [
+        "Given two devices offline, when same list edited concurrently, then last-write-wins applies after sync",
+        "Given concurrent task creation, when synced, then all tasks persist without loss",
+        "Given conflicting task edits, when synced, then most recent edit by timestamp wins",
+        "Given sync validation tests, when executed, then 100% of conflict scenarios resolve correctly",
+        "Given multi-device testing, when complete, then no data corruption or duplication detected"
+      ]
+    },
+    {
+      "id": "ISS-020",
+      "acceptance_criteria": [
+        "Given new user, when completing full onboarding, then first task created within 2 minutes",
+        "Given onboarding flow, when tested with 10 users, then ≥8 users (80%) complete first task in <2min",
+        "Given registration to first task, when measured, then zero help documentation is required",
+        "Given onboarding test, when complete, then all critical paths (signup, login, create task) validated",
+        "Given user feedback, when collected, then zero learning curve requirement is validated"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "todo-app-mvp": {
+    "version": 3,
+    "metadata": {
+      "created": "2025-10-24T22:22:59.224Z",
+      "project_id": "test-todo-app-project-590e62ba2ec8",
+      "estimate_style": "tshirt",
+      "max_size": "M",
+      "cycle_slug": "todo-app-mvp",
+      "artifact_source": "./docs/prd.md"
+    },
+    "objective": {
+      "task_objective": "Build a minimal, fast, cross-platform todo app that enables users to capture, organize, and complete tasks with zero learning curve and offline-first reliability",
+      "purpose": "Help users stay organized without overthinking organization by providing a lightweight task management tool that reduces cognitive overhead and task paralysis through speed and simplicity",
+      "affected_users": [
+        "early-stage-startup-founders",
+        "freelancers",
+        "people-switching-from-complex-tools",
+        "professionals",
+        "solo-operators",
+        "students"
+      ],
+      "requirements_count": 26,
+      "constraints_count": 11,
+      "clarifications": [
+        {
+          "question": "Should users create an account before adding tasks?",
+          "answer": "Yes, users should create an account before adding tasks using better-auth with organization plugin support",
+          "timestamp": "2025-10-24"
+        },
+        {
+          "question": "How to handle conflicts when editing same list offline?",
+          "answer": "Use last-write-wins conflict resolution strategy",
+          "timestamp": "2025-10-24"
+        }
+      ]
+    },
+    "issues": {
+      "total": 20,
+      "by_category": {
+        "foundation": 3,
+        "feature": 14,
+        "risk": 2,
+        "meta": 1
+      },
+      "by_size": {
+        "XS": 19,
+        "S": 1,
+        "M": 0,
+        "L": 0,
+        "XL": 0
+      },
+      "rcs_statistics": {
+        "min": 7,
+        "max": 20,
+        "avg": 11.6,
+        "median": 11
+      },
+      "acceptance_criteria_total": 102,
+      "list": [
+        {
+          "id": "ISS-001",
+          "provisional_title": "Design and implement database schema for tasks, lists, and users",
+          "category": "foundation",
+          "size": "XS",
+          "rcs": 14,
+          "deps": [],
+          "risk": null,
+          "acceptance_criteria_count": 5,
+          "labels": ["planning:linear", "type:foundation"]
+        },
+        {
+          "id": "ISS-002",
+          "provisional_title": "Integrate better-auth with organization plugin",
+          "category": "foundation",
+          "size": "XS",
+          "rcs": 11,
+          "deps": [],
+          "risk": null,
+          "acceptance_criteria_count": 4,
+          "labels": ["planning:linear", "type:foundation"]
+        },
+        {
+          "id": "ISS-003",
+          "provisional_title": "Set up offline-first IndexedDB storage layer",
+          "category": "foundation",
+          "size": "XS",
+          "rcs": 12,
+          "deps": ["ISS-001"],
+          "risk": null,
+          "acceptance_criteria_count": 5,
+          "labels": ["planning:linear", "type:foundation"]
+        },
+        {
+          "id": "ISS-004",
+          "provisional_title": "Build user authentication flow with registration and login",
+          "category": "feature",
+          "size": "XS",
+          "rcs": 13,
+          "deps": ["ISS-002"],
+          "risk": null,
+          "acceptance_criteria_count": 6,
+          "labels": ["planning:linear", "type:feature"]
+        },
+        {
+          "id": "ISS-005",
+          "provisional_title": "Create default lists initialization (Inbox, Today, Completed)",
+          "category": "feature",
+          "size": "XS",
+          "rcs": 12,
+          "deps": ["ISS-001", "ISS-003"],
+          "risk": null,
+          "acceptance_criteria_count": 5,
+          "labels": ["planning:linear", "type:feature"]
+        },
+        {
+          "id": "ISS-006",
+          "provisional_title": "Implement inline task creation with keyboard shortcuts",
+          "category": "feature",
+          "size": "XS",
+          "rcs": 14,
+          "deps": ["ISS-001", "ISS-003", "ISS-005"],
+          "risk": null,
+          "acceptance_criteria_count": 6,
+          "labels": ["planning:linear", "type:feature"]
+        },
+        {
+          "id": "ISS-007",
+          "provisional_title": "Implement task completion toggle with animation",
+          "category": "feature",
+          "size": "XS",
+          "rcs": 11,
+          "deps": ["ISS-006"],
+          "risk": null,
+          "acceptance_criteria_count": 5,
+          "labels": ["planning:linear", "type:feature"]
+        },
+        {
+          "id": "ISS-008",
+          "provisional_title": "Build list management CRUD operations",
+          "category": "feature",
+          "size": "XS",
+          "rcs": 17,
+          "deps": ["ISS-005"],
+          "risk": null,
+          "acceptance_criteria_count": 6,
+          "labels": ["planning:linear", "type:feature"]
+        },
+        {
+          "id": "ISS-009",
+          "provisional_title": "Add due date management to tasks",
+          "category": "feature",
+          "size": "XS",
+          "rcs": 11,
+          "deps": ["ISS-006"],
+          "risk": null,
+          "acceptance_criteria_count": 6,
+          "labels": ["planning:linear", "type:feature"]
+        },
+        {
+          "id": "ISS-010",
+          "provisional_title": "Implement drag-and-drop task reordering between lists",
+          "category": "feature",
+          "size": "XS",
+          "rcs": 13,
+          "deps": ["ISS-006", "ISS-008"],
+          "risk": null,
+          "acceptance_criteria_count": 5,
+          "labels": ["planning:linear", "type:feature"]
+        },
+        {
+          "id": "ISS-011",
+          "provisional_title": "Build Today view with due today and overdue task filtering",
+          "category": "feature",
+          "size": "XS",
+          "rcs": 11,
+          "deps": ["ISS-009"],
+          "risk": null,
+          "acceptance_criteria_count": 5,
+          "labels": ["planning:linear", "type:feature"]
+        },
+        {
+          "id": "ISS-012",
+          "provisional_title": "Build Upcoming view with day/week grouping",
+          "category": "feature",
+          "size": "XS",
+          "rcs": 11,
+          "deps": ["ISS-009"],
+          "risk": null,
+          "acceptance_criteria_count": 5,
+          "labels": ["planning:linear", "type:feature"]
+        },
+        {
+          "id": "ISS-013",
+          "provisional_title": "Add completed tasks visibility toggle",
+          "category": "feature",
+          "size": "XS",
+          "rcs": 7,
+          "deps": ["ISS-007"],
+          "risk": null,
+          "acceptance_criteria_count": 4,
+          "labels": ["planning:linear", "type:feature"]
+        },
+        {
+          "id": "ISS-014",
+          "provisional_title": "Implement task progress counter display",
+          "category": "feature",
+          "size": "XS",
+          "rcs": 7,
+          "deps": ["ISS-007", "ISS-011"],
+          "risk": null,
+          "acceptance_criteria_count": 4,
+          "labels": ["planning:linear", "type:feature"]
+        },
+        {
+          "id": "ISS-015",
+          "provisional_title": "Create empty state components for lists and tasks",
+          "category": "feature",
+          "size": "XS",
+          "rcs": 7,
+          "deps": ["ISS-006"],
+          "risk": null,
+          "acceptance_criteria_count": 4,
+          "labels": ["planning:linear", "type:feature"]
+        },
+        {
+          "id": "ISS-016",
+          "provisional_title": "Implement minimal single-column UI layout",
+          "category": "feature",
+          "size": "XS",
+          "rcs": 11,
+          "deps": [],
+          "risk": null,
+          "acceptance_criteria_count": 5,
+          "labels": ["planning:linear", "type:feature"]
+        },
+        {
+          "id": "ISS-017",
+          "provisional_title": "Build offline-first sync engine with last-write-wins",
+          "category": "feature",
+          "size": "S",
+          "rcs": 20,
+          "deps": ["ISS-003"],
+          "risk": "high",
+          "acceptance_criteria_count": 7,
+          "labels": ["planning:linear", "risk:high", "type:feature"]
+        },
+        {
+          "id": "ISS-018",
+          "provisional_title": "Optimize performance to meet <1.5s task creation and <2s load targets",
+          "category": "risk",
+          "size": "XS",
+          "rcs": 11,
+          "deps": ["ISS-006", "ISS-016", "ISS-017"],
+          "risk": "medium",
+          "acceptance_criteria_count": 5,
+          "labels": ["planning:linear", "risk:medium", "type:risk"]
+        },
+        {
+          "id": "ISS-019",
+          "provisional_title": "Validate multi-device sync with conflict scenarios",
+          "category": "risk",
+          "size": "XS",
+          "rcs": 11,
+          "deps": ["ISS-017"],
+          "risk": "high",
+          "acceptance_criteria_count": 5,
+          "labels": ["planning:linear", "risk:high", "type:risk"]
+        },
+        {
+          "id": "ISS-020",
+          "provisional_title": "End-to-end onboarding flow validation",
+          "category": "meta",
+          "size": "XS",
+          "rcs": 11,
+          "deps": ["ISS-004", "ISS-006", "ISS-015"],
+          "risk": null,
+          "acceptance_criteria_count": 5,
+          "labels": ["planning:linear", "type:meta"]
+        }
+      ]
+    },
+    "hashes": {
+      "plan": "a37fdda2c526789a89ea0db6542eaced75fe2b12de5015a7da0a23990cd261cc",
+      "artifact_raw": "a8f3e2d1c5b4a9f7e6d8c2b1a5f4e3d2c1b9a8f7e6d5c4b3a2f1e9d8c7b6a5f4",
+      "artifact_normalized": "b9e4f3d2c6b5a1f8e7d9c3b2a6f5e4d3c2b1a9f8e7d6c5b4a3f2e1d9c8b7a6f5",
+      "config_fingerprint": "29f4c7cebb9eed1e2725e36c208cb1e3fabd919cb169fcf6649a5fbccc63ca04"
+    },
+    "readiness": {
+      "ready": true,
+      "pending_steps": [],
+      "advisories": ["Some glossary terms are unused; verify terminology"],
+      "requires_split": false,
+      "findings": {
+        "errors": 0,
+        "warnings": 3
+      },
+      "timestamp": "2025-10-24T22:22:59.224Z"
+    },
+    "mutation": {
+      "status": "not_executed",
+      "reason": "Awaiting user approval to proceed with Linear transfer",
+      "dry_run": false
+    },
+    "diff": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    }
+  }
+}

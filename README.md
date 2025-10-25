@@ -73,3 +73,7 @@ my-better-t-app/
 - `bun check-types`: Check TypeScript types across all apps
 - `bun db:push`: Push schema changes to database
 - `bun db:studio`: Open database studio UI
+
+```sh
+/plan-linear-new-format ./docs/prd.md --linear-project-id test-todo-app-project-590e62ba2ec8 --estimate-style tshirt
+```
